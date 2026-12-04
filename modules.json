@@ -1504,7 +1504,8 @@
         "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
         "logoH": "44px",
         "bgcolor": "var(--mx-site-surface, #f6f7f9)",
-        "color": "var(--mx-site-text, #111318)"
+        "color": "var(--mx-site-text, #111318)",
+        "logoimg": ""
       },
       "data": [],
       "veri": {
@@ -1663,56 +1664,66 @@
           "tr": "Daha fazla bilgi",
           "en": "Learn more"
         },
-        "linkUrl": ""
+        "linkUrl": "",
+        "stil": "serit",
+        "desen": "cizgiler"
       },
       "data": [
         {
-          "deger": "5000",
+          "deger": 5000,
+          "sonek": "",
+          "ikon": "warehouse",
           "etiket": {
             "tr": "m² depo alanı",
             "en": "m² of warehouse",
             "ar": "م² مساحة مستودع"
           },
-          "not": {
+          "aciklama": {
             "tr": "Kurgusal demo değeri",
             "en": "Fictional demo figure",
             "ar": "قيمة تجريبية"
           }
         },
         {
-          "deger": "1200",
+          "deger": 1200,
+          "sonek": "",
+          "ikon": "inventory_2",
           "etiket": {
             "tr": "Stoklu kalem",
             "en": "Stocked items",
             "ar": "صنف في المخزون"
           },
-          "not": {
+          "aciklama": {
             "tr": "Kurgusal demo değeri",
             "en": "Fictional demo figure",
             "ar": "قيمة تجريبية"
           }
         },
         {
-          "deger": "8",
+          "deger": 8,
+          "sonek": "",
+          "ikon": "local_shipping",
           "etiket": {
             "tr": "Sevkiyat aracı",
             "en": "Delivery vehicles",
             "ar": "مركبة توصيل"
           },
-          "not": {
+          "aciklama": {
             "tr": "Kurgusal demo değeri",
             "en": "Fictional demo figure",
             "ar": "قيمة تجريبية"
           }
         },
         {
-          "deger": "6",
+          "deger": 6,
+          "sonek": "",
+          "ikon": "schedule",
           "etiket": {
             "tr": "Gün açık (haftada)",
             "en": "Days open a week",
             "ar": "أيام العمل أسبوعيًا"
           },
-          "not": {
+          "aciklama": {
             "tr": "Kurgusal demo değeri",
             "en": "Fictional demo figure",
             "ar": "قيمة تجريبية"
@@ -1733,7 +1744,7 @@
       "name": "Değer Alt Çizgi — ikonsuz büyük başlıklar, akan alt çizgi",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -2021,12 +2032,23 @@
         "listeLabel": {
           "tr": "Ekip üyeleri",
           "en": "Team members"
+        },
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "cardbg": "var(--mx-site-surface, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "titlecolor": "var(--mx-site-text, #1b1b1b)",
+        "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "badge": {
+          "tr": "Market ekibi",
+          "en": "Store team",
+          "ar": "فريق المتجر"
         }
       },
       "data": [
         {
-          "ad": "Kadir E.",
-          "unvan": {
+          "name": "Kadir E.",
+          "role": {
             "tr": "Satış danışmanı",
             "en": "Sales advisor",
             "ar": "مستشار مبيعات"
@@ -2035,11 +2057,12 @@
             "tr": "Malzeme seçimi ve metrajda 11 yıl.",
             "en": "11 years in material selection and quantity takeoff.",
             "ar": "11 عامًا في اختيار المواد وحساب الكميات."
-          }
+          },
+          "img": ""
         },
         {
-          "ad": "Selim O.",
-          "unvan": {
+          "name": "Selim O.",
+          "role": {
             "tr": "Depo sorumlusu",
             "en": "Warehouse lead",
             "ar": "مسؤول المستودع"
@@ -2048,11 +2071,12 @@
             "tr": "Stok ve palet düzeninde 8 yıl.",
             "en": "8 years in stock and pallet management.",
             "ar": "8 سنوات في إدارة المخزون والطبليات."
-          }
+          },
+          "img": ""
         },
         {
-          "ad": "Hüseyin R.",
-          "unvan": {
+          "name": "Hüseyin R.",
+          "role": {
             "tr": "Sevkiyat sorumlusu",
             "en": "Dispatch lead",
             "ar": "مسؤول التوصيل"
@@ -2061,7 +2085,8 @@
             "tr": "Şantiye sevkiyat planında 6 yıl.",
             "en": "6 years in site delivery planning.",
             "ar": "6 سنوات في تخطيط التوصيل إلى المواقع."
-          }
+          },
+          "img": ""
         }
       ],
       "category": "team",
@@ -2085,7 +2110,7 @@
       "name": "Yorum Sosyal Gönderi — paylaşım kartı biçiminde yorumlar",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "accentText": "var(--mx-site-primary-contrast, #ffffff)",
         "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
@@ -2442,10 +2467,31 @@
           "en": "Ask a question"
         },
         "ctaUrl": "iletisim",
-        "ilkAcik": true
+        "ilkAcik": true,
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "cardbg": "var(--mx-site-surface, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "titlecolor": "var(--mx-site-text, #1b1b1b)",
+        "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "badge": {
+          "tr": "SSS",
+          "en": "FAQ",
+          "ar": "الأسئلة الشائعة"
+        }
       },
       "data": [
         {
+          "question": {
+            "tr": "Şantiyeye teslim yapıyor musunuz?",
+            "en": "Do you deliver to site?",
+            "ar": "هل توصّلون إلى الموقع؟"
+          },
+          "answer": {
+            "tr": "Evet; adres ve araç erişimine göre sevkiyat planlanır (demo metin).",
+            "en": "Yes; delivery is planned by address and vehicle access (demo text).",
+            "ar": "نعم؛ يُخطَّط التوصيل حسب العنوان وإمكانية وصول المركبة (نص تجريبي)."
+          },
           "soru": {
             "tr": "Şantiyeye teslim yapıyor musunuz?",
             "en": "Do you deliver to site?",
@@ -2458,6 +2504,16 @@
           }
         },
         {
+          "question": {
+            "tr": "Küçük miktar satıyor musunuz?",
+            "en": "Do you sell small quantities?",
+            "ar": "هل تبيعون كميات صغيرة؟"
+          },
+          "answer": {
+            "tr": "Evet; torba ve adet bazında perakende satış da yapılır (demo metin).",
+            "en": "Yes; retail sales by bag or piece are available too (demo text).",
+            "ar": "نعم؛ تتوفر مبيعات التجزئة بالكيس أو بالقطعة أيضًا (نص تجريبي)."
+          },
           "soru": {
             "tr": "Küçük miktar satıyor musunuz?",
             "en": "Do you sell small quantities?",
@@ -2470,6 +2526,16 @@
           }
         },
         {
+          "question": {
+            "tr": "Sitedeki görseller ve veriler gerçek midir?",
+            "en": "Are the images and data on the site real?",
+            "ar": "هل الصور والبيانات في الموقع حقيقية؟"
+          },
+          "answer": {
+            "tr": "Hayır; bu bir kurulum örneğidir. Görseller temsilî, adlar, rakamlar ve kişiler kurgusaldır.",
+            "en": "No; this is a setup example. Images are representative and names, figures and people are fictional.",
+            "ar": "لا؛ هذا مثال تركيب. الصور تمثيلية والأسماء والأرقام والشخصيات افتراضية."
+          },
           "soru": {
             "tr": "Sitedeki görseller ve veriler gerçek midir?",
             "en": "Are the images and data on the site real?",
@@ -2482,6 +2548,16 @@
           }
         },
         {
+          "question": {
+            "tr": "Fiyatlar nasıl belirlenir?",
+            "en": "How are prices determined?",
+            "ar": "كيف تُحدَّد الأسعار؟"
+          },
+          "answer": {
+            "tr": "Malzemeye, miktara ve sevkiyat mesafesine göre teklifle belirlenir; genel bir fiyat aralığı bu demoda yer almaz.",
+            "en": "Prices are quoted by material, quantity and delivery distance; no general range is shown in this demo.",
+            "ar": "تُحدَّد الأسعار بعرض حسب المادة والكمية ومسافة التوصيل؛ ولا يُذكر نطاق عام في هذا العرض."
+          },
           "soru": {
             "tr": "Fiyatlar nasıl belirlenir?",
             "en": "How are prices determined?",
@@ -2798,7 +2874,7 @@
       "local": "body",
       "desing": {
         "img": "sanayi-ekip-saha.webp",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "cerceve-ofset",
         "name": {
           "tr": "Beton Market",
@@ -3074,7 +3150,54 @@
           "tr": "Kredi kartı gerekmez · 5 dakikada dönüş",
           "en": "No credit card required · Reply within 5 minutes"
         },
-        "accentText": "#ffffff"
+        "accentText": "#ffffff",
+        "stil": "gradient",
+        "sag": "whatsapp",
+        "radius": "2px",
+        "number": "903420260102",
+        "numberText": "+90 342 026 01 02",
+        "hours": {
+          "tr": "Pzt–Cmt 07:30 – 19:00",
+          "en": "Mon–Sat 07:30 – 19:00",
+          "ar": "الاثنين–السبت 07:30 – 19:00"
+        },
+        "text": {
+          "tr": "Teklif için iki iş günü içinde dönüş yaparız. Bu demo sitede veri saklanmaz.",
+          "en": "We reply with a quote within two business days. No data is stored on this demo site.",
+          "ar": "نردّ بعرض سعر خلال يومي عمل. لا تُحفظ أي بيانات في هذا الموقع التجريبي."
+        },
+        "btn1Label": {
+          "tr": "Teklif al",
+          "en": "Get a quote",
+          "ar": "اطلب عرض سعر"
+        },
+        "btn1Url": "teklif-al",
+        "btn2Label": {
+          "tr": "Malzemeleri gör",
+          "en": "See materials",
+          "ar": "شاهد المواد"
+        },
+        "btn2Url": "hizmetler",
+        "waTitle": {
+          "tr": "WhatsApp ile yazın",
+          "en": "Write on WhatsApp",
+          "ar": "راسلنا عبر واتساب"
+        },
+        "waLabel": {
+          "tr": "Mesaj gönder",
+          "en": "Send a message",
+          "ar": "أرسل رسالة"
+        },
+        "hoursLabel": {
+          "tr": "Çalışma saatleri",
+          "en": "Opening hours",
+          "ar": "ساعات العمل"
+        },
+        "waMessage": {
+          "tr": "Merhaba, Beton Market ile iletişime geçmek istiyorum.",
+          "en": "Hello, I would like to get in touch with Beton Market.",
+          "ar": "مرحبًا، أودّ التواصل مع Beton Market."
+        }
       },
       "data": [],
       "veri": {
